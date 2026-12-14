@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Velvet Reel Cinemas – Premium Seats, Food and Private Screenings</title>
+<meta name="claude:search" content="Movie theatre website called Velvet Reel Cinemas with premium recliner and couple sofa seats, seat-side food combos, and private screenings for birthdays, anniversaries and proposals with a custom film, name on screen and decorations. Visitors pick seats on a seat map or build a private celebration and see the total. Deep plum and brass-gold cinema styling with a premium home page and perks band, plus a facilities section (parking, lounge, café, kids corner, gaming zone, accessibility, Wi-Fi, gift vouchers), and a custom movie-poster maker for birthdays and anniversaries printed at the theatre, inside a 10-floor mall directory covering dresses, watches, footwear, kids, electronics, beauty, food court, cinema and rooftop floors.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1E0B24;--surface:#2C1233;--ink:#FBEFE3;--muted:#C9AFC9;--gold:#E8B04B;--velvet:#9E1F45;--line:#4A2A52;--on-gold:#2A1100;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#FBF3EE;--surface:#fff;--ink:#2A1030;--muted:#6B4F70;--gold:#9A5B00;--velvet:#9E1F45;--line:#E6D3DC;--on-gold:#fff;color-scheme:light}}
+:root[data-theme="light"]{--bg:#FBF3EE;--surface:#fff;--ink:#2A1030;--muted:#6B4F70;--gold:#9A5B00;--velvet:#9E1F45;--line:#E6D3DC;--on-gold:#fff;color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 Outfit,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05;margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;align-items:center;padding:18px 0}
+nav b{font:800 1.3rem Fraunces,serif;color:var(--gold)}
+nav a{text-decoration:none;font-weight:600;margin-left:16px;color:inherit}
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 70% at 50% 0,var(--velvet) 0,var(--bg) 62%)}
+.hero .wrap{padding-bottom:70px}
+.hero h1{font-size:clamp(2.6rem,9vw,5.8rem);font-weight:800;max-width:12ch;margin-top:40px}
+.hero p{max-width:50ch;font-size:1.2rem;margin:20px 0 28px;color:var(--muted)}
+.screen{height:10px;width:min(560px,90%);background:var(--ink);border-radius:50%;margin:46px 0 0;box-shadow:0 0 70px 26px var(--gold);opacity:.85}
+.btn{display:inline-block;background:var(--gold);color:var(--on-gold);font:600 1rem Outfit,sans-serif;border:0;border-radius:999px;padding:14px 26px;text-decoration:none;cursor:pointer}
+.btn:focus-visible,input:focus-visible,select:focus-visible,.seat:focus-visible,.tab:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hero h1{background:linear-gradient(180deg,#FFF3D6,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .wrap{border-bottom:1px solid var(--gold)}
+.ghost{display:inline-block;margin-left:10px;color:var(--ink);border:2px solid var(--gold);border-radius:999px;padding:12px 24px;font-weight:600;text-decoration:none}
+.ghost:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.perks{background:var(--surface);border-bottom:1px solid var(--line)}
+.perks .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0}
+.perk{padding:22px 18px;border-left:1px solid var(--line)}
+.perk:first-child{border-left:0}
+.perk b{display:block;font:800 1.15rem Fraunces,serif;color:var(--gold)}
+.perk span{color:var(--muted);font-size:.95rem}
+.fac{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.fac div{background:var(--bg);border:2px solid var(--line);border-radius:16px;padding:20px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px}
+.fac em{font-style:normal;font-size:1.8rem;grid-row:span 2}
+.fac b{font:800 1.1rem Fraunces,serif}
+.fac span{color:var(--muted);font-size:.95rem}
+.poster{aspect-ratio:2/3;width:100%;max-width:320px;margin:0 auto;border-radius:10px;padding:22px 18px;display:flex;flex-direction:column;justify-content:space-between;text-align:center;color:#fff;box-shadow:0 18px 50px rgba(0,0,0,.45);border:3px solid #fff;overflow:hidden;overflow-wrap:anywhere}
+.poster small{opacity:.9;font-size:.8rem}
+.poster h3{font-size:clamp(1.7rem,7vw,2.3rem);font-weight:800;text-shadow:0 2px 10px rgba(0,0,0,.4)}
+.poster p{margin:6px 0 0;font-style:italic}
+.poster .rate{display:inline-block;border:1px solid #fff;border-radius:6px;padding:1px 8px;font-size:.75rem;margin-top:8px}
+.s-birthday{background:linear-gradient(160deg,#FF4E8A,#FF9E3D)}
+.s-anniv{background:linear-gradient(160deg,#5B1040,#D6456B)}
+.s-proposal{background:linear-gradient(160deg,#10224D,#7C4DBA)}
+.s-action{background:linear-gradient(160deg,#111,#B3261E)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px;align-items:start}
+.mall{border-bottom:1px solid var(--line)}
+.find{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{font:600 .95rem Outfit,sans-serif;color:var(--ink);background:var(--surface);border:2px solid var(--gold);border-radius:999px;padding:7px 16px;cursor:pointer}
+.chip:focus-visible,.fl:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.mgrid{display:grid;grid-template-columns:minmax(150px,210px) 1fr;gap:26px;align-items:start}
+@media (max-width:620px){.mgrid{grid-template-columns:1fr}.flrs{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:6px}.flrs .fl{margin:0}}
+.fl{display:block;width:100%;text-align:left;font:600 1rem Outfit,sans-serif;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:12px;padding:9px 14px;margin-bottom:6px;cursor:pointer}
+.fl span{display:block;font-weight:400;font-size:.82rem;color:var(--muted)}
+.fl[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--on-gold)}
+.fl[aria-pressed="true"] span{color:inherit}
+.stores{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px}
+.stores div{background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:16px}
+.stores b{display:block;font:800 1.05rem Fraunces,serif}
+.stores span{color:var(--muted);font-size:.95rem}
+section{padding:66px 0}
+h2{font-size:clamp(1.9rem,5vw,3rem);font-weight:800;margin-bottom:12px}
+.lead{color:var(--muted);max-width:58ch;margin:0 0 30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:24px}
+.card.top{border-color:var(--gold)}
+.card h3{font-size:1.3rem;margin-bottom:6px}
+.card p{margin:0 0 12px;color:var(--muted)}
+.pr{font:800 1.6rem Fraunces,serif;color:var(--gold)}
+.pr small{font:400 .9rem Outfit,sans-serif;color:var(--muted)}
+.alt{background:var(--surface)}
+.alt .card{background:var(--bg)}
+.tabs{display:flex;gap:8px;margin-bottom:22px;flex-wrap:wrap}
+.tab{font:600 1rem Outfit,sans-serif;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:999px;padding:10px 20px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--gold);color:var(--on-gold);border-color:var(--gold)}
+.panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px;align-items:start}
+form,.box{background:var(--surface);border:2px solid var(--line);border-radius:20px;padding:24px;display:grid;gap:14px}
+label{font-weight:600;display:grid;gap:6px}
+input[type=text],input[type=tel],input[type=number],input[type=date],select{font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:11px;width:100%}
+.chk{display:flex;gap:10px;align-items:center;font-weight:400}
+.chk input{width:20px;height:20px;accent-color:var(--gold)}
+.map{display:grid;gap:8px;justify-content:center}
+.row{display:flex;gap:6px;align-items:center;justify-content:center}
+.row i{width:18px;font-style:normal;color:var(--muted);font-size:.85rem}
+.seat{width:30px;height:28px;border-radius:8px 8px 4px 4px;border:2px solid var(--line);background:var(--bg);cursor:pointer;padding:0}
+.seat.rec{border-color:var(--gold)}
+.seat.sofa{width:64px;border-color:var(--velvet)}
+.seat[aria-pressed="true"]{background:var(--gold);border-color:var(--gold)}
+.seat:disabled{background:var(--line);opacity:.5;cursor:not-allowed}
+.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:.9rem;justify-content:center}
+.sum{background:var(--bg);border-radius:12px;padding:14px;min-height:4.4em}
+.sum strong{font:800 1.5rem Fraunces,serif;color:var(--gold)}
+.note{color:var(--muted);font-size:.9rem;margin:0}
+.err{color:#FF8A8A;font-weight:600;min-height:1.4em;margin:0}
+@media (prefers-color-scheme:light){.err{color:#B3261E}}
+.ok{border-color:var(--gold)}
+footer{padding:36px 0;color:var(--muted);border-top:1px solid var(--line)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav><b>Velvet Reel Cinemas</b><div><a href="#mall">Mall</a><a href="#seats">Seats</a><a href="#food">Food</a><a href="#celebrate">Celebrate</a><a href="#facilities">Facilities</a><a href="#posters">Posters</a><a href="#book">Book</a></div></nav>
+    <h1>Your seat. Your film. Your night.</h1>
+    <p>Recliners with seat-side food, and private screenings where you pick the film and your name goes up on the big screen. All inside a 10-floor mall with dresses, watches, shoes, food and more.</p>
+    <a class="btn" href="#book">Book a premium seat</a><a class="ghost" href="#celebrate">Plan a celebration</a>
+    <div class="screen" aria-hidden="true"></div>
+  </div>
+</header>
+
+<main>
+<div class="perks"><div class="wrap">
+  <div class="perk"><b>Recliner seating</b><span>Lie back with a blanket and side table</span></div>
+  <div class="perk"><b>Seat-side service</b><span>Food served at your seat, no queue</span></div>
+  <div class="perk"><b>Private screenings</b><span>Book a whole screen for your group</span></div>
+  <div class="perk"><b>Your name on screen</b><span>Custom message before your film</span></div>
+</div></div>
+<section id="mall" class="mall"><div class="wrap">
+  <h2>Shop the whole mall</h2>
+  <p class="lead">Ten floors under one roof. Watch a film, then shop for a dress or a new watch. Tap a floor, or jump straight to what you need.</p>
+  <div class="find" id="fd"></div>
+  <div class="mgrid"><div class="flrs" id="fls"></div><div aria-live="polite"><h3 id="fh"></h3><p class="note" id="fb" style="margin-top:6px"></p><div class="stores" id="fs"></div></div></div>
+</div></section>
+
+<section id="seats"><div class="wrap">
+  <h2>Seats</h2>
+  <p class="lead">Every row has a clear view of the screen. Premium seats come with service at your seat.</p>
+  <div class="cards">
+    <div class="card"><h3>Classic</h3><p>Cushioned seats with wide leg room.</p><div class="pr">₹180 <small>/ seat</small></div></div>
+    <div class="card top"><h3>Premium Recliner</h3><p>Fully reclining seat, side table, blanket, and a popcorn and drink combo brought to you.</p><div class="pr">₹450 <small>/ seat</small></div></div>
+    <div class="card"><h3>Couple Sofa</h3><p>Two-seater sofa with a shared table and a rose on arrival.</p><div class="pr">₹800 <small>/ sofa</small></div></div>
+  </div>
+</div></section>
+
+<section id="food" class="alt"><div class="wrap">
+  <h2>Food at your seat</h2>
+  <p class="lead">Order when you book and we’ll serve it at the start of the film.</p>
+  <div class="cards">
+    <div class="card"><h3>Snack combo</h3><p>Large popcorn and a soft drink.</p><div class="pr">₹250</div></div>
+    <div class="card"><h3>Full meal</h3><p>Veg or non-veg burger, fries and a drink.</p><div class="pr">₹550</div></div>
+    <div class="card"><h3>Party platter</h3><p>Nachos, sliders, wings and drinks for four.</p><div class="pr">₹1,400</div></div>
+  </div>
+</div></section>
+
+<section id="celebrate"><div class="wrap">
+  <h2>Celebrate in private</h2>
+  <p class="lead">Book a whole screen for a birthday, anniversary, proposal, farewell or movie night with friends. Choose the film, the message on screen and the extras.</p>
+  <div class="cards">
+    <div class="card"><h3>Private Suite</h3><p>Up to 8 guests, 2 hours, recliners.</p><div class="pr">₹4,999</div></div>
+    <div class="card top"><h3>Grand Screen</h3><p>Up to 20 guests, 3 hours, recliners and sofas.</p><div class="pr">₹9,999</div></div>
+    <div class="card"><h3>Your film</h3><p>Pick any film, play your own video, or run a photo montage of the person you’re celebrating.</p></div>
+  </div>
+</div></section>
+
+<section id="facilities" class="alt"><div class="wrap">
+  <h2>Facilities</h2>
+  <p class="lead">Everything you need before, during and after the film.</p>
+  <div class="fac">
+    <div><em aria-hidden="true">🎞️</em><b>4K projection, surround sound</b><span>Sharp picture and clear sound in every screen.</span></div>
+    <div><em aria-hidden="true">🛋️</em><b>Premium lounge</b><span>Wait in comfort with free tea, coffee and water.</span></div>
+    <div><em aria-hidden="true">🍿</em><b>Café and snack counter</b><span>Fresh popcorn, burgers, desserts and hot drinks.</span></div>
+    <div><em aria-hidden="true">🚗</em><b>Free parking and valet</b><span>Covered parking for cars and two-wheelers.</span></div>
+    <div><em aria-hidden="true">♿</em><b>Accessible screens</b><span>Ramps, wheelchair spaces and lift access.</span></div>
+    <div><em aria-hidden="true">🧸</em><b>Kids’ corner</b><span>A supervised play area while grown-ups book.</span></div>
+    <div><em aria-hidden="true">🎮</em><b>Gaming zone</b><span>Arcade and console games for the wait.</span></div>
+    <div><em aria-hidden="true">📶</em><b>Free Wi-Fi</b><span>Fast Wi-Fi in the lounge and café.</span></div>
+    <div><em aria-hidden="true">📸</em><b>Photo booth</b><span>Props for birthdays and anniversary shots.</span></div>
+    <div><em aria-hidden="true">🎁</em><b>Gift vouchers</b><span>Give a show, a recliner or a private screening.</span></div>
+    <div><em aria-hidden="true">❄️</em><b>Air-conditioned halls</b><span>Cool, clean screens with deep-cleaned seats.</span></div>
+    <div><em aria-hidden="true">🚻</em><b>Clean restrooms</b><span>Cleaned every hour, with baby-care rooms.</span></div>
+  </div>
+</div></section>
+
+<section id="book"><div class="wrap">
+  <h2>Book</h2>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" id="t1" aria-selected="true" aria-controls="p1">Book a show</button>
+    <button class="tab" role="tab" id="t2" aria-selected="false" aria-controls="p2">Private celebration</button>
+  </div>
+
+  <div class="panel" id="p1" role="tabpanel" aria-labelledby="t1">
+    <form id="f1" novalidate>
+      <label>Film (sample titles)<select id="mv"><option>Marina Nights (Tamil)</option><option>The Last Monsoon (Hindi)</option><option>Space Run 3 (English)</option></select></label>
+      <label>Date<input type="date" id="d1"></label>
+      <label>Show time<select id="st"><option>11:00 am</option><option>2:30 pm</option><option>6:00 pm</option><option>9:30 pm</option></select></label>
+      <label>Food for every seat<select id="fd1"><option value="0">No food</option><option value="250">Snack combo (+₹250)</option><option value="550">Full meal (+₹550)</option></select></label>
+      <label>Name<input type="text" id="n1" autocomplete="name"></label>
+      <label>Phone<input type="tel" id="ph1" autocomplete="tel"></label>
+      <p class="err" id="e1" role="alert"></p>
+      <button class="btn" type="submit">Confirm booking</button>
+    </form>
+    <div class="box">
+      <strong>Pick your seats</strong>
+      <div class="legend"><span>◻ Classic</span><span style="color:var(--gold)">◻ Recliner</span><span style="color:var(--velvet)">◻ Sofa</span><span>■ Taken</span></div>
+      <p class="note" style="text-align:center">Screen this way ↑</p>
+      <div class="map" id="map"></div>
+      <div class="sum" id="s1" aria-live="polite"></div>
+      <div class="box ok" id="o1" hidden></div>
+    </div>
+  </div>
+
+  <div class="panel" id="p2" role="tabpanel" aria-labelledby="t2" hidden>
+    <form id="f2" novalidate>
+      <label>Occasion<select id="oc"><option>Birthday</option><option>Anniversary</option><option>Proposal</option><option>Farewell</option><option>Friends’ movie night</option></select></label>
+      <label>Screen<select id="vn"><option value="suite">Private Suite, up to 8 guests (₹4,999)</option><option value="grand">Grand Screen, up to 20 guests (₹9,999)</option></select></label>
+      <label>Guests<input type="number" id="gs" min="1" max="20" value="6"></label>
+      <label>Date<input type="date" id="d2"></label>
+      <label>Start time<select id="tm"><option>10:00 am</option><option>1:00 pm</option><option>4:00 pm</option><option>7:30 pm</option></select></label>
+      <label>Film or video<input type="text" id="mf" placeholder="Any film, or “our own video”" maxlength="60"></label>
+      <label>Message on the big screen<input type="text" id="msg" placeholder="Happy Birthday Priya!" maxlength="50"></label>
+      <fieldset style="border:0;padding:0;margin:0;display:grid;gap:8px"><legend style="font-weight:600;margin-bottom:6px">Extras</legend>
+        <label class="chk"><input type="checkbox" class="ad" value="1500"> Balloons and banner decoration (₹1,500)</label>
+        <label class="chk"><input type="checkbox" class="ad" value="900"> 1 kg cake (₹900)</label>
+        <label class="chk"><input type="checkbox" class="ad" value="1200"> Photo montage on screen (₹1,200)</label>
+        <label class="chk"><input type="checkbox" class="ad" value="1800"> Fairy-light surprise entry (₹1,800)</label>
+      </fieldset>
+      <label>Food for every guest<select id="fd2"><option value="0">No food</option><option value="250">Snack combo (+₹250 each)</option><option value="550">Full meal (+₹550 each)</option></select></label>
+      <label>Name<input type="text" id="n2" autocomplete="name"></label>
+      <label>Phone<input type="tel" id="ph2" autocomplete="tel"></label>
+      <p class="err" id="e2" role="alert"></p>
+      <button class="btn" type="submit">Request private screening</button>
+    </form>
+    <div class="box">
+      <strong>Your celebration</strong>
+      <div class="sum" id="s2" aria-live="polite"></div>
+      <p class="note">We’ll call to confirm the film and the message before your date. Pay at the theatre.</p>
+      <div class="box ok" id="o2" hidden></div>
+    </div>
+  </div>
+</div></section>
+<section id="posters" class="alt"><div class="wrap">
+  <h2>Custom movie posters</h2>
+  <p class="lead">Make a poster for your birthday, anniversary or proposal, styled like a real film poster. We print it here at the theatre, so you can carry it in or hang it in your private screen.</p>
+  <div class="pgrid">
+    <form id="fp" novalidate>
+      <label>Poster style<select id="px"><option value="s-birthday">Birthday blast</option><option value="s-anniv">Anniversary romance</option><option value="s-proposal">Proposal night</option><option value="s-action">Action hero</option></select></label>
+      <label>Movie title<input type="text" id="pt_i" value="Priya’s 25th" maxlength="30"></label>
+      <label>Tagline<input type="text" id="pg_i" value="One night. One legend." maxlength="50"></label>
+      <label>Starring<input type="text" id="ps_i" value="Priya Raman" maxlength="40"></label>
+      <label>Date<input type="text" id="pd_i" value="Coming 21 December" maxlength="30"></label>
+      <label>Size<select id="sz"><option value="299">A4 (₹299)</option><option value="499">A3 (₹499)</option><option value="799">A2 (₹799)</option></select></label>
+      <label class="chk"><input type="checkbox" id="fr"> Add a frame (₹350)</label>
+      <label>Copies<input type="number" id="qt" min="1" max="20" value="1"></label>
+      <label>Name<input type="text" id="np" autocomplete="name"></label>
+      <label>Phone<input type="tel" id="php" autocomplete="tel"></label>
+      <div class="sum" id="sp" aria-live="polite"></div>
+      <p class="note">Want your photo on it? Show it at the counter or send it on WhatsApp after you order. Ready the same day.</p>
+      <p class="err" id="ep" role="alert"></p>
+      <button class="btn" type="submit">Order poster</button>
+      <div class="box ok" id="op" hidden></div>
+    </form>
+    <div class="poster s-birthday" id="po" role="img" aria-label="Poster preview">
+      <small>Velvet Reel Cinemas presents</small>
+      <div><h3 id="pt"></h3><p id="pg"></p></div>
+      <div><p id="ps"></p><p id="pd"></p><span class="rate">Rated U for Unforgettable</span></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Velvet Reel Cinemas · 8 Marina Road · Open daily. Sample name, films and prices, replace with your own.</div></footer>
+
+<script>
+const $=id=>document.getElementById(id),fmt=v=>"₹"+Math.round(v).toLocaleString("en-IN");
+const iso=(()=>{const d=new Date();d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,10)})();
+["d1","d2"].forEach(i=>{$(i).min=iso;$(i).value=iso});
+/* tabs */
+[["t1","p1","t2","p2"],["t2","p2","t1","p1"]].forEach(([a,pa,b,pb])=>$(a).onclick=()=>{$(a).setAttribute("aria-selected","true");$(b).setAttribute("aria-selected","false");$(pa).hidden=false;$(pb).hidden=true});
+/* seat map */
+const rows=[["A",8,"Classic",180],["B",8,"Classic",180],["C",6,"Recliner",450],["D",6,"Recliner",450],["E",4,"Sofa",800]];
+const sel=new Set();
+function taken(r,i){return ((r.charCodeAt(0)*7+i*3+(new Date($("d1").value).getDate()||0))%5)===0}
+function draw(){const m=$("map");m.textContent="";rows.forEach(([r,n,k,p])=>{const row=document.createElement("div");row.className="row";const l=document.createElement("i");l.textContent=r;row.append(l);
+ for(let i=1;i<=n;i++){const id=r+i,b=document.createElement("button");b.type="button";b.className="seat "+(k==="Recliner"?"rec":k==="Sofa"?"sofa":"");b.setAttribute("aria-label",`${k} ${id}, ${fmt(p)}`);
+  b.disabled=taken(r,i);if(b.disabled)sel.delete(id);b.setAttribute("aria-pressed",sel.has(id));
+  b.onclick=()=>{sel.has(id)?sel.delete(id):sel.add(id);draw();sum1()};row.append(b)}m.append(row)})}
+function price(id){return rows.find(r=>r[0]===id[0])[3]}
+function sum1(){const s=$("s1");s.textContent="";const ids=[...sel],seats=ids.reduce((a,i)=>a+price(i),0),f=ids.length*(+$("fd1").value),t=seats+f;
+ const a=document.createElement("div");a.textContent=ids.length?`Seats ${ids.join(", ")} · ${$("st").value}`:"Choose one or more seats on the map.";
+ const b=document.createElement("div"),g=document.createElement("strong");g.textContent=fmt(t);b.append(g);s.append(a,b);return t}
+["fd1","st","d1","mv"].forEach(i=>$(i).addEventListener("input",()=>{draw();sum1()}));
+$("f1").onsubmit=e=>{e.preventDefault();
+ if(!sel.size)return $("e1").textContent="Choose at least one seat.";
+ if(!$("n1").value.trim())return $("e1").textContent="Enter your name.";
+ if($("ph1").value.replace(/\D/g,"").length<10)return $("e1").textContent="Enter a 10-digit phone number.";
+ $("e1").textContent="";const t=sum1(),o=$("o1");o.hidden=false;o.textContent="";
+ const h=document.createElement("h3"),p=document.createElement("p");h.textContent="Seats booked";
+ p.textContent=`${$("n1").value.trim()}, seats ${[...sel].join(", ")} for ${$("mv").value} on ${$("d1").value} at ${$("st").value}. Pay ${fmt(t)} at the counter.`;o.append(h,p);o.scrollIntoView({behavior:"smooth",block:"center"})};
+/* private */
+const V={suite:{n:"Private Suite",p:4999,max:8},grand:{n:"Grand Screen",p:9999,max:20}};
+function sum2(){const v=V[$("vn").value],g=Math.max(1,+$("gs").value||1),ex=[...document.querySelectorAll(".ad:checked")].reduce((a,c)=>a+ +c.value,0),f=g*(+$("fd2").value),t=v.p+ex+f;
+ const s=$("s2");s.textContent="";const a=document.createElement("div");a.textContent=`${$("oc").value} · ${v.n} · ${g} guests · ${$("tm").value}`;
+ const b=document.createElement("div"),n=document.createElement("strong");n.textContent=fmt(t);b.append(n);s.append(a,b);
+ if(g>v.max){const w=document.createElement("p");w.className="note";w.style.color="var(--gold)";w.textContent=`${v.n} holds up to ${v.max} guests. Choose a bigger screen or fewer guests.`;s.append(w)}
+ return{t,g,v}}
+$("f2").addEventListener("input",sum2);
+$("f2").onsubmit=e=>{e.preventDefault();const r=sum2();
+ if(r.g>r.v.max)return $("e2").textContent=`${r.v.n} holds up to ${r.v.max} guests.`;
+ if(!$("n2").value.trim())return $("e2").textContent="Enter your name.";
+ if($("ph2").value.replace(/\D/g,"").length<10)return $("e2").textContent="Enter a 10-digit phone number.";
+ $("e2").textContent="";const o=$("o2");o.hidden=false;o.textContent="";const h=document.createElement("h3"),p=document.createElement("p");h.textContent="Request received";
+ const msg=$("msg").value.trim(),mf=$("mf").value.trim();
+ p.textContent=`${$("n2").value.trim()}, we’ve noted your ${$("oc").value.toLowerCase()} in the ${r.v.n} on ${$("d2").value} at ${$("tm").value}${mf?", film: "+mf:""}${msg?", screen message: “"+msg+"”":""}. Estimated total ${fmt(r.t)}. We’ll call you to confirm.`;o.append(h,p);o.scrollIntoView({behavior:"smooth",block:"center"})};
+draw();sum1();sum2();
+/* poster maker */
+function poster(){const m=[["pt","pt_i"],["pg","pg_i"],["ps","ps_i"],["pd","pd_i"]];
+ m.forEach(([o,i])=>$(o).textContent=$(i).value.trim());
+ $("ps").textContent=$("ps_i").value.trim()?"Starring "+$("ps_i").value.trim():"";
+ $("po").className="poster "+$("px").value;
+ const q=Math.max(1,Math.min(20,+$("qt").value||1)),t=((+$("sz").value)+($("fr").checked?350:0))*q;
+ const s=$("sp");s.textContent="";const a=document.createElement("div");a.textContent=`${q} poster${q>1?"s":""}, ${$("sz").selectedOptions[0].text.split(" ")[0]}${$("fr").checked?", framed":""}`;
+ const b=document.createElement("div"),g=document.createElement("strong");g.textContent=fmt(t);b.append(g);s.append(a,b);return t}
+$("fp").addEventListener("input",poster);
+$("fp").onsubmit=e=>{e.preventDefault();const t=poster();
+ if(!$("pt_i").value.trim())return $("ep").textContent="Enter a movie title.";
+ if(!$("np").value.trim())return $("ep").textContent="Enter your name.";
+ if($("php").value.replace(/\D/g,"").length<10)return $("ep").textContent="Enter a 10-digit phone number.";
+ $("ep").textContent="";const o=$("op");o.hidden=false;o.textContent="";const h=document.createElement("h3"),p=document.createElement("p");h.textContent="Poster ordered";
+ p.textContent=`${$("np").value.trim()}, your poster “${$("pt_i").value.trim()}” is ordered. Total ${fmt(t)}. Collect it from the counter today and pay there.`;o.append(h,p);o.scrollIntoView({behavior:"smooth",block:"center"})};
+poster();
+/* mall directory */
+const F=[
+["G","Lobby and services","Tickets, coffee and parking help.",[["Ticket counter","Book shows and buy gift vouchers"],["Brew & Bean Café","Coffee, tea and snacks"],["Valet and parking desk","Cars and two-wheelers"],["Info desk","Mall maps, lost and found"]]],
+["1","Dresses and fashion","Clothes for the whole family.",[["Silk Thread Women’s Wear","Sarees, kurtis and dresses"],["Gentry Menswear","Shirts, suits and jeans"],["Festive Ethnic House","Wedding and festival wear"],["Party Dress Studio","Gowns and cocktail dresses"]]],
+["2","Watches and accessories","Time, shades and shine.",[["Tick Tock Watches","Analog and smart watches"],["Time Vault","Premium and luxury watches"],["Shade Sunglasses","Frames and sunglasses"],["Gold Line Jewellery","Everyday and festive jewellery"]]],
+["3","Footwear and bags","Shoes, sneakers and travel bags.",[["Step Up Shoes","Formal and casual shoes"],["Sneaker Lab","Sports and street sneakers"],["Bag Bazaar","Handbags and luggage"],["Leather Works","Wallets and belts"]]],
+["4","Kids’ world","Clothes, toys and play.",[["Little Stars Kidswear","Clothes for ages 0 to 12"],["Toy Planet","Toys, games and puzzles"],["Baby Care","Strollers and baby essentials"],["Play Corner","Supervised play area"]]],
+["5","Electronics and gaming","Phones, gadgets and games.",[["Mobile Hub","Phones and accessories"],["Gadget Galaxy","Laptops and smart devices"],["Game Arcade","Arcade and console games"],["Headphone Bar","Try before you buy"]]],
+["6","Beauty and wellness","Look good before the show.",[["Glow Salon","Hair, makeup and styling"],["Barber & Co","Haircuts and grooming"],["Spa Serene","Massage and spa"],["Perfume Gallery","Fragrances and gift sets"]]],
+["7","Home, gifts and posters","Gifts and custom prints.",[["Poster and Photo Studio","Custom movie posters printed here"],["Gift Garden","Cards, flowers and hampers"],["Home Nest","Decor and kitchenware"],["Frame Factory","Photo frames while you wait"]]],
+["8","Food court","Eat before or after the film.",[["Dosa Corner","South Indian classics"],["Burger Barn","Burgers, fries and shakes"],["Pizza Oven","Wood-fired pizza"],["Biryani House","Veg and non-veg biryani"],["Sweet Tooth","Ice cream and desserts"]]],
+["9","Cinema","All our screens are here.",[["Classic Screens","Cushioned seats, great value"],["Premium Recliner Screens","Recliners with seat-side food"],["Private Suite and Grand Screen","Birthdays, proposals and parties"],["Cinema Lounge","Free tea, coffee and Wi-Fi"]]],
+["10","Rooftop","Open-air fun above the city.",[["Rooftop Lounge","Evening drinks and snacks"],["Party Hall","Birthday and anniversary parties"],["Open-air Screen","Weekend outdoor film nights"],["Sunset Café","Light bites with a view"]]]];
+const Q=[["Dresses","1"],["Watches","2"],["Shoes and bags","3"],["Kids","4"],["Mobiles","5"],["Salon","6"],["Posters","7"],["Food","8"],["Cinema","9"],["Parties","10"]];
+let cur="1";
+function mall(){const l=$("fls");l.textContent="";[...F].reverse().forEach(f=>{const b=document.createElement("button");b.type="button";b.className="fl";b.setAttribute("aria-pressed",f[0]===cur);
+ b.textContent=f[0]==="G"?"Ground":"Floor "+f[0];const s=document.createElement("span");s.textContent=f[1];b.append(s);b.onclick=()=>{cur=f[0];mall()};l.append(b)});
+ const f=F.find(x=>x[0]===cur);$("fh").textContent=(f[0]==="G"?"Ground floor":"Floor "+f[0])+": "+f[1];$("fb").textContent=f[2];
+ const st=$("fs");st.textContent="";f[3].forEach(([n,d])=>{const c=document.createElement("div"),b=document.createElement("b"),s=document.createElement("span");b.textContent=n;s.textContent=d;c.append(b,s);st.append(c)})}
+Q.forEach(([t,fl])=>{const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=t;b.onclick=()=>{cur=fl;mall()};$("fd").append(b)});
+mall();
+</body>
+</html>
